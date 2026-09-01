@@ -1,0 +1,462 @@
+{
+  "Company Timeline": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Year",
+        "1": "Milestone"
+      },
+      {
+        "0": "2011",
+        "1": "Founded as a single boutique store in Banjara Hills, Hyderabad"
+      },
+      {
+        "0": "2013",
+        "1": "Launched first in-house manufacturing unit"
+      },
+      {
+        "0": "2015",
+        "1": "Opened second store in Kukatpally, Hyderabad"
+      },
+      {
+        "0": "2017",
+        "1": "Expanded to Bengaluru and Chennai"
+      },
+      {
+        "0": "2019",
+        "1": "Launched e-commerce website and mobile app"
+      },
+      {
+        "0": "2020",
+        "1": "Introduced made-to-order bridal wear line"
+      },
+      {
+        "0": "2021",
+        "1": "Opened flagship store in Delhi (Connaught Place)"
+      },
+      {
+        "0": "2022",
+        "1": "Crossed 50,000 loyalty program members"
+      },
+      {
+        "0": "2023",
+        "1": "Launched international shipping to 5 countries"
+      },
+      {
+        "0": "2024",
+        "1": "Opened store in Pune (Koregaon Park)"
+      }
+    ],
+    "raw_texts": "Year Milestone 2011 Founded as a single boutique store in Banjara Hills, Hyderabad 2013 Launched first in-house manufacturing unit 2015 Opened second store in Kukatpally, Hyderabad 2017 Expanded to Bengaluru and Chennai 2019 Launched e-commerce website and mobile app 2020 Introduced made-to-order bridal wear line 2021 Opened flagship store in Delhi (Connaught Place) 2022 Crossed 50,000 loyalty program members 2023 Launched international shipping to 5 countries 2024 Opened store in Pune (Koregaon Park)"
+  },
+  "3. Leadership & Organization_2": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Role",
+        "1": "Function",
+        "2": "Based In"
+      },
+      {
+        "0": "Founder & Creative Director",
+        "1": "Design & Merchandising",
+        "2": "Hyderabad"
+      },
+      {
+        "0": "Head of Retail Operations",
+        "1": "Store Operations",
+        "2": "Hyderabad"
+      },
+      {
+        "0": "Head of Manufacturing",
+        "1": "Supply Chain",
+        "2": "Hyderabad"
+      },
+      {
+        "0": "Head of E-commerce",
+        "1": "Digital & Online Sales",
+        "2": "Bengaluru"
+      },
+      {
+        "0": "Head of Artisan Relations",
+        "1": "Weaver Cooperative Liaison",
+        "2": "Hyderabad"
+      }
+    ],
+    "raw_texts": "Role Function Based In Founder & Creative Director Design & Merchandising Hyderabad Head of Retail Operations Store Operations Hyderabad Head of Manufacturing Supply Chain Hyderabad Head of E-commerce Digital & Online Sales Bengaluru Head of Artisan Relations Weaver Cooperative Liaison Hyderabad"
+  },
+  "4. Store Locations_3": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Store Code",
+        "1": "City",
+        "2": "Area",
+        "3": "Store Type"
+      },
+      {
+        "0": "VH-HYD-01",
+        "1": "Hyderabad",
+        "2": "Banjara Hills",
+        "3": "Flagship"
+      },
+      {
+        "0": "VH-HYD-02",
+        "1": "Hyderabad",
+        "2": "Kukatpally",
+        "3": "Standard"
+      },
+      {
+        "0": "VH-BLR-01",
+        "1": "Bengaluru",
+        "2": "Indiranagar",
+        "3": "Standard"
+      },
+      {
+        "0": "VH-CHN-01",
+        "1": "Chennai",
+        "2": "T. Nagar",
+        "3": "Standard"
+      },
+      {
+        "0": "VH-DEL-01",
+        "1": "Delhi",
+        "2": "Connaught Place",
+        "3": "Flagship"
+      },
+      {
+        "0": "VH-PUN-01",
+        "1": "Pune",
+        "2": "Koregaon Park",
+        "3": "Standard"
+      }
+    ],
+    "raw_texts": "Store Code City Area Store Type VH-HYD-01 Hyderabad Banjara Hills Flagship VH-HYD-02 Hyderabad Kukatpally Standard VH-BLR-01 Bengaluru Indiranagar Standard VH-CHN-01 Chennai T. Nagar Standard VH-DEL-01 Delhi Connaught Place Flagship VH-PUN-01 Pune Koregaon Park Standard"
+  },
+  "Men's Collection_4": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Item",
+        "1": "Fabric",
+        "2": "Price Range (INR)"
+      },
+      {
+        "0": "Classic Kurta",
+        "1": "Pure Cotton",
+        "2": "Rs. 1,499 - Rs. 2,299"
+      },
+      {
+        "0": "Silk Kurta-Pajama Set",
+        "1": "Silk Blend",
+        "2": "Rs. 3,499 - Rs. 5,999"
+      },
+      {
+        "0": "Wedding Sherwani",
+        "1": "Raw Silk with Zari Work",
+        "2": "Rs. 8,999 - Rs. 18,999"
+      },
+      {
+        "0": "Nehru Jacket",
+        "1": "Brocade",
+        "2": "Rs. 2,199 - Rs. 4,499"
+      },
+      {
+        "0": "Dhoti-Kurta Set",
+        "1": "Cotton Silk",
+        "2": "Rs. 2,999 - Rs. 4,999"
+      },
+      {
+        "0": "Bandhgala Suit",
+        "1": "Wool Blend",
+        "2": "Rs. 6,999 - Rs. 12,999"
+      },
+      {
+        "0": "Festive Kurta (Printed)",
+        "1": "Cotton",
+        "2": "Rs. 1,299 - Rs. 1,899"
+      }
+    ],
+    "raw_texts": "Item Fabric Price Range (INR) Classic Kurta Pure Cotton Rs. 1,499 - Rs. 2,299 Silk Kurta-Pajama Set Silk Blend Rs. 3,499 - Rs. 5,999 Wedding Sherwani Raw Silk with Zari Work Rs. 8,999 - Rs. 18,999 Nehru Jacket Brocade Rs. 2,199 - Rs. 4,499 Dhoti-Kurta Set Cotton Silk Rs. 2,999 - Rs. 4,999 Bandhgala Suit Wool Blend Rs. 6,999 - Rs. 12,999 Festive Kurta (Printed) Cotton Rs. 1,299 - Rs. 1,899"
+  },
+  "Women's Collection_5": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Item",
+        "1": "Fabric",
+        "2": "Price Range (INR)"
+      },
+      {
+        "0": "Anarkali Suit",
+        "1": "Georgette",
+        "2": "Rs. 2,999 - Rs. 6,999"
+      },
+      {
+        "0": "Bridal Lehenga",
+        "1": "Silk with Handwork",
+        "2": "Rs. 15,999 - Rs. 45,999"
+      },
+      {
+        "0": "Casual Kurti",
+        "1": "Rayon",
+        "2": "Rs. 899 - Rs. 1,799"
+      },
+      {
+        "0": "Banarasi Saree",
+        "1": "Pure Banarasi Silk",
+        "2": "Rs. 6,999 - Rs. 22,999"
+      },
+      {
+        "0": "Fusion Indo-Western Gown",
+        "1": "Crepe/Silk Blend",
+        "2": "Rs. 4,499 - Rs. 9,999"
+      },
+      {
+        "0": "Palazzo Suit Set",
+        "1": "Cotton Silk",
+        "2": "Rs. 2,499 - Rs. 4,499"
+      },
+      {
+        "0": "Party Wear Saree",
+        "1": "Chiffon/Georgette",
+        "2": "Rs. 3,499 - Rs. 7,999"
+      }
+    ],
+    "raw_texts": "Item Fabric Price Range (INR) Anarkali Suit Georgette Rs. 2,999 - Rs. 6,999 Bridal Lehenga Silk with Handwork Rs. 15,999 - Rs. 45,999 Casual Kurti Rayon Rs. 899 - Rs. 1,799 Banarasi Saree Pure Banarasi Silk Rs. 6,999 - Rs. 22,999 Fusion Indo-Western Gown Crepe/Silk Blend Rs. 4,499 - Rs. 9,999 Palazzo Suit Set Cotton Silk Rs. 2,499 - Rs. 4,499 Party Wear Saree Chiffon/Georgette Rs. 3,499 - Rs. 7,999"
+  },
+  "Kids' Collection_6": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Item",
+        "1": "Fabric",
+        "2": "Price Range (INR)"
+      },
+      {
+        "0": "Boys' Festive Kurta Set",
+        "1": "Cotton Silk",
+        "2": "Rs. 999 - Rs. 1,799"
+      },
+      {
+        "0": "Girls' Lehenga Choli",
+        "1": "Silk Blend",
+        "2": "Rs. 1,499 - Rs. 2,999"
+      },
+      {
+        "0": "Boys' Sherwani (Mini)",
+        "1": "Brocade",
+        "2": "Rs. 2,499 - Rs. 3,999"
+      }
+    ],
+    "raw_texts": "Item Fabric Price Range (INR) Boys' Festive Kurta Set Cotton Silk Rs. 999 - Rs. 1,799 Girls' Lehenga Choli Silk Blend Rs. 1,499 - Rs. 2,999 Boys' Sherwani (Mini) Brocade Rs. 2,499 - Rs. 3,999"
+  },
+  "Accessories_7": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Item",
+        "1": "Price Range (INR)"
+      },
+      {
+        "0": "Dupatta (Standalone)",
+        "1": "Rs. 499 - Rs. 1,999"
+      },
+      {
+        "0": "Juttis / Ethnic Footwear",
+        "1": "Rs. 899 - Rs. 2,499"
+      },
+      {
+        "0": "Potli Bags",
+        "1": "Rs. 599 - Rs. 1,499"
+      },
+      {
+        "0": "Statement Jewelry Sets",
+        "1": "Rs. 799 - Rs. 3,499"
+      },
+      {
+        "0": "Turbans / Safas",
+        "1": "Rs. 699 - Rs. 1,999"
+      }
+    ],
+    "raw_texts": "Item Price Range (INR) Dupatta (Standalone) Rs. 499 - Rs. 1,999 Juttis / Ethnic Footwear Rs. 899 - Rs. 2,499 Potli Bags Rs. 599 - Rs. 1,499 Statement Jewelry Sets Rs. 799 - Rs. 3,499 Turbans / Safas Rs. 699 - Rs. 1,999"
+  },
+  "Fabric Care Guide_8": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Fabric Type",
+        "1": "Care Instructions"
+      },
+      {
+        "0": "Silk / Zari Work",
+        "1": "Dry-clean only"
+      },
+      {
+        "0": "Cotton",
+        "1": "Machine washable, gentle cycle"
+      },
+      {
+        "0": "Rayon",
+        "1": "Hand wash recommended, cold water"
+      },
+      {
+        "0": "Georgette / Chiffon",
+        "1": "Dry-clean recommended"
+      },
+      {
+        "0": "Wool Blend (Bandhgala)",
+        "1": "Dry-clean only, store with mothballs"
+      }
+    ],
+    "raw_texts": "Fabric Type Care Instructions Silk / Zari Work Dry-clean only Cotton Machine washable, gentle cycle Rayon Hand wash recommended, cold water Georgette / Chiffon Dry-clean recommended Wool Blend (Bandhgala) Dry-clean only, store with mothballs"
+  },
+  "International Shipping_9": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Country",
+        "1": "Estimated Delivery"
+      },
+      {
+        "0": "United States",
+        "1": "15-20 business days"
+      },
+      {
+        "0": "United Kingdom",
+        "1": "12-17 business days"
+      },
+      {
+        "0": "United Arab Emirates",
+        "1": "10-14 business days"
+      },
+      {
+        "0": "Australia",
+        "1": "15-20 business days"
+      },
+      {
+        "0": "Singapore",
+        "1": "12-16 business days"
+      }
+    ],
+    "raw_texts": "Country Estimated Delivery United States 15-20 business days United Kingdom 12-17 business days United Arab Emirates 10-14 business days Australia 15-20 business days Singapore 12-16 business days"
+  },
+  "9. Loyalty Program — Vastraa Circle_10": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Tier",
+        "1": "Annual Spend Threshold",
+        "2": "Benefits"
+      },
+      {
+        "0": "Silver",
+        "1": "Rs. 0 - Rs. 25,000",
+        "2": "5% cashback on purchases"
+      },
+      {
+        "0": "Gold",
+        "1": "Rs. 25,001 - Rs. 75,000",
+        "2": "7% cashback, early sale access"
+      },
+      {
+        "0": "Platinum",
+        "1": "Above Rs. 75,000",
+        "2": "10% cashback, free alterations, priority bridal appointments"
+      }
+    ],
+    "raw_texts": "Tier Annual Spend Threshold Benefits Silver Rs. 0 - Rs. 25,000 5% cashback on purchases Gold Rs. 25,001 - Rs. 75,000 7% cashback, early sale access Platinum Above Rs. 75,000 10% cashback, free alterations, priority bridal appointments"
+  },
+  "11. Contact & Corporate Information_11": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Department",
+        "1": "Contact Purpose"
+      },
+      {
+        "0": "Customer Support",
+        "1": "Order status, returns, general queries"
+      },
+      {
+        "0": "Bridal Concierge",
+        "1": "Bridal trial bookings, custom orders"
+      },
+      {
+        "0": "Wholesale Desk",
+        "1": "B2B and bulk order inquiries"
+      },
+      {
+        "0": "Careers",
+        "1": "Job applications and internships"
+      }
+    ],
+    "raw_texts": "Department Contact Purpose Customer Support Order status, returns, general queries Bridal Concierge Bridal trial bookings, custom orders Wholesale Desk B2B and bulk order inquiries Careers Job applications and internships"
+  },
+  "Minimum Order Quantities_12": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Category",
+        "1": "Minimum Order Quantity",
+        "2": "Wholesale Discount"
+      },
+      {
+        "0": "Men's Kurtas",
+        "1": "25 pieces per style",
+        "2": "20% off retail"
+      },
+      {
+        "0": "Women's Kurtis",
+        "1": "25 pieces per style",
+        "2": "20% off retail"
+      },
+      {
+        "0": "Sarees",
+        "1": "15 pieces per style",
+        "2": "15% off retail"
+      },
+      {
+        "0": "Sherwanis / Lehengas",
+        "1": "10 pieces per style",
+        "2": "12% off retail"
+      },
+      {
+        "0": "Accessories",
+        "1": "50 pieces per style",
+        "2": "25% off retail"
+      }
+    ],
+    "raw_texts": "Category Minimum Order Quantity Wholesale Discount Men's Kurtas 25 pieces per style 20% off retail Women's Kurtis 25 pieces per style 20% off retail Sarees 15 pieces per style 15% off retail Sherwanis / Lehengas 10 pieces per style 12% off retail Accessories 50 pieces per style 25% off retail"
+  },
+  "Typical Roles_13": {
+    "source": "vastraa_heritage_brand_doc (1).docx",
+    "rows": [
+      {
+        "0": "Department",
+        "1": "Example Roles"
+      },
+      {
+        "0": "Design & Merchandising",
+        "1": "Junior Designer, Merchandiser, Trend Analyst"
+      },
+      {
+        "0": "Retail Operations",
+        "1": "Store Manager, Sales Associate, Visual Merchandiser"
+      },
+      {
+        "0": "Manufacturing",
+        "1": "Master Tailor, Quality Control Associate, Production Supervisor"
+      },
+      {
+        "0": "E-commerce",
+        "1": "Digital Marketing Associate, Catalog Manager, Customer Support Executive"
+      },
+      {
+        "0": "Artisan Relations",
+        "1": "Cooperative Liaison Officer"
+      }
+    ],
+    "raw_texts": "Department Example Roles Design & Merchandising Junior Designer, Merchandiser, Trend Analyst Retail Operations Store Manager, Sales Associate, Visual Merchandiser Manufacturing Master Tailor, Quality Control Associate, Production Supervisor E-commerce Digital Marketing Associate, Catalog Manager, Customer Support Executive Artisan Relations Cooperative Liaison Officer"
+  }
+}
